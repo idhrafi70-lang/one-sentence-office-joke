@@ -14,9 +14,18 @@ JOKE = "I asked for a raise and got a pizza party, so now I expense my rent in s
 
 
 def main() -> None:
+    # Gate check: the entry must be one sentence, 1-199 characters.
+    # Fail loudly instead of writing an entry the judge would reject.
+    if not 1 <= len(JOKE) <= 199:
+        raise ValueError(f"joke is {len(JOKE)} chars, gate is 1-199")
+    if JOKE.count(".") != 1 or not JOKE.endswith("."):
+        raise ValueError("joke must be exactly one sentence")
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8", newline="") as f:
         f.write(JOKE)
+    with open("/output/entry.txt", "rb") as f:
+        if f.read().decode("utf-8") != JOKE:
+            raise ValueError("written entry does not match the joke")
 
 
 if __name__ == "__main__":
