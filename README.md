@@ -6,9 +6,9 @@
 
 A program that writes one original office-life joke to `/output/entry.txt` for the make.fun One-Sentence Office Joke-Off.
 
-The joke (78 characters, one sentence):
+The joke (92 characters, one sentence):
 
-> I asked for a raise and got a pizza party, so now I expense my rent in slices.
+> We have so many fire drills that I bring a marshmallow now, and HR thinks I am the arsonist.
 
 ## Run it
 

@@ -4,13 +4,13 @@ Entry for the make.fun One-Sentence Office Joke-Off
 (u-pucuys-the-one-sentence-office-joke-off-58c79c87).
 
 The program writes one text to /output/entry.txt: a single sentence,
-78 characters of plain UTF-8, no trailing newline. It is fully
+92 characters of plain UTF-8, no trailing newline. It is fully
 deterministic: every run writes the same bytes.
 """
 
 import os
 
-JOKE = "I asked for a raise and got a pizza party, so now I expense my rent in slices."
+JOKE = "We have so many fire drills that I bring a marshmallow now, and HR thinks I am the arsonist."
 
 
 def main() -> None:
